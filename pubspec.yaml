@@ -1,0 +1,44 @@
+name: finance_manager
+description: "A new Flutter project for manual financial tracking."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  pdf: ^3.11.3
+  printing: ^5.11.0
+  cloud_functions: ^5.0.0
+
+  # Firebase Core
+  firebase_core: ^3.15.2
+
+  # Firestore Database
+  cloud_firestore: ^5.4.4
+
+  # Optional: Firebase Auth (if you later want login)
+  firebase_auth: ^5.2.0
+
+  # Optional: Google Sign-In (if login needed)
+  google_sign_in: ^6.2.1
+
+  # Cupertino icons
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.0
+
+  # Date formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
